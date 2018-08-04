@@ -33,7 +33,7 @@ Spawns in roofed forests
 The Enderia
 Spawns in the end
 ![Enderia](https://i.imgur.com/xq8Wzky.png)
-You might have seen something interesting in that photo.... YES! The Illusioner spawns in the end now! and has some texture changes to fit!
+You might have seen something interesting in that photo.... YES! The Illusioner spawns in the end now!
 
 The Dimon 
 Spawns in the end
